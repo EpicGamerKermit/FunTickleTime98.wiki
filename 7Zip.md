@@ -1,0 +1,1 @@
+7Zip is a extraction software for the file extension .7z and many others including and not limited to, .zip, .XZ, .TAR.
