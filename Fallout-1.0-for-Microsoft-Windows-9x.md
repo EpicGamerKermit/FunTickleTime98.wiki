@@ -1,0 +1,3 @@
+Fallout is a 1997 role-playing video game developed and published by Interplay Productions. The game features a post-apocalyptic and chiefly retro-futuristic setting, taking place in the mid-22nd century decades after a global nuclear war. This game was made before the aquisition of the license to continue the franchise with 3 Games from Bethesda Softworks in 2004. This lead to the full aquisition of the game series in 2007.
+
+Developed and Published by Interplay Productions.
